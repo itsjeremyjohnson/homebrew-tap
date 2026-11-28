@@ -19,7 +19,6 @@ brew install <cli-name>
 | [brightlocal-cli](https://github.com/builtbyrobben/brightlocal-cli) | `brew install brightlocal-cli` | BrightLocal local SEO and citation management CLI |
 | [trello-cli](https://github.com/builtbyrobben/trello-cli) | `brew install trello-cli` | Trello board and card management CLI |
 | [namecheap-cli](https://github.com/builtbyrobben/namecheap-cli) | `brew install namecheap-cli` | Namecheap domain and DNS management CLI |
-| [quickbooks-cli](https://github.com/builtbyrobben/quickbooks-cli) | `brew install quickbooks-cli` | QuickBooks Online accounting CLI |
 | [docusign-cli](https://github.com/builtbyrobben/docusign-cli) | `brew install docusign-cli` | DocuSign eSignature CLI |
 | [unifi-cli](https://github.com/builtbyrobben/unifi-cli) | `brew install unifi-cli` | UniFi network controller CLI |
 
